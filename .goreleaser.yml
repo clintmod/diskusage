@@ -13,7 +13,7 @@ brew:
   # Defaults are shown.
   commit_author:
     name: clintmod
-    email: cmodien@gmail.com
+    email: 188043+clintmod@users.noreply.github.com
   # Folder inside the repository to put the formula.
   # Default is the root folder.
   folder: "Formula"
